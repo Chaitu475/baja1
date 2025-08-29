@@ -83,9 +83,9 @@ function processArrayData(data: string[]): BfhlResponse {
 
   return {
     is_success: true,
-    user_id: "john_doe_17091999", // Format: {full_name_ddmmyyyy}
-    email: "john@xyz.com",
-    roll_number: "ABCD123",
+    user_id: "g_chaitanya_9896",
+    email: "chaitanya.22bce9896@vitapstudent.ac.in",
+    roll_number: "22BCE9896",
     odd_numbers: oddNumbers,
     even_numbers: evenNumbers,
     alphabets: alphabets,
